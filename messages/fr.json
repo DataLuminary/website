@@ -901,7 +901,9 @@
         "vistacast": "Analyses d'IA spécifiques à la scène pour les usines, les magasins et les entrepôts.",
         "vistaremote": "Analyse des effectifs avec assistance au déploiement à distance."
       }
-    }
+    },
+    "legalTerms": "Conditions",
+    "legalPrivacy": "Confidentialité"
   },
   "terminal": {
     "title": "DataLuminary — Démarrage local dans 5 minutes",
@@ -911,5 +913,11 @@
     "frontendComment": "# Interface utilisateur frontale → localhost:3003",
     "done": "# ✓ 3 commandes, 5 minutes, c'est fait !",
     "defaultAccount": "# Compte par défaut : admin / admin !@#123"
+  },
+  "legal": {
+    "back": "Retour à l’accueil",
+    "terms": "Conditions d’utilisation",
+    "privacy": "Politique de confidentialité",
+    "langNotice": "Ce document n’est disponible qu’en anglais. En cas de divergence avec une traduction, le texte anglais prévaut."
   }
 }

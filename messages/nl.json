@@ -895,7 +895,9 @@
         "vistacast": "Scenariospecifieke AI-analyse voor fabrieken, winkels en magazijnen.",
         "vistaremote": "Personeelsanalyse met ondersteuning voor externe implementatie."
       }
-    }
+    },
+    "legalTerms": "Voorwaarden",
+    "legalPrivacy": "Privacy"
   },
   "terminal": {
     "title": "DataLuminary — Lokaal starten in 5 minuten",
@@ -905,5 +907,11 @@
     "frontendComment": "# Frontend UI   → localhost:3003",
     "done": "# ✓  3 commando's, 5 minuten, klaar!",
     "defaultAccount": "# Standaardaccount: admin / admin!@#123"
+  },
+  "legal": {
+    "back": "Terug naar home",
+    "terms": "Gebruiksvoorwaarden",
+    "privacy": "Privacybeleid",
+    "langNotice": "Dit document is alleen in het Engels beschikbaar. Bij verschillen met een vertaling geldt de Engelse tekst."
   }
 }

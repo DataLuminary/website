@@ -895,7 +895,9 @@
         "vistacast": "工場・店舗・倉庫など現場特化の AI データ分析。",
         "vistaremote": "従業員データ分析とリモート導入支援を提供。"
       }
-    }
+    },
+    "legalTerms": "利用規約",
+    "legalPrivacy": "プライバシー"
   },
   "terminal": {
     "title": "DataLuminary — 5 分でローカル起動",
@@ -905,5 +907,11 @@
     "frontendComment": "# フロントエンド UI   → localhost:3003",
     "done": "# ✓  3 コマンド、5 分で完了！",
     "defaultAccount": "# デフォルトアカウント: admin / admin!@#123"
+  },
+  "legal": {
+    "back": "ホームに戻る",
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "langNotice": "この文書は英語版のみです。翻訳との間に相違がある場合は英語版が優先されます。"
   }
 }

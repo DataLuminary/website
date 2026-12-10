@@ -895,7 +895,9 @@
         "vistacast": "Analisi AI per scenari specifici: fabbriche, negozi e magazzini.",
         "vistaremote": "Analisi del personale con assistenza al deployment remoto."
       }
-    }
+    },
+    "legalTerms": "Termini",
+    "legalPrivacy": "Privacy"
   },
   "terminal": {
     "title": "DataLuminary — Avvio locale in 5 minuti",
@@ -905,5 +907,11 @@
     "frontendComment": "# Interfaccia frontend   → localhost:3003",
     "done": "# ✓  3 comandi, 5 minuti, fatto!",
     "defaultAccount": "# Account predefinito: admin / admin!@#123"
+  },
+  "legal": {
+    "back": "Torna alla home",
+    "terms": "Termini di utilizzo",
+    "privacy": "Informativa sulla privacy",
+    "langNotice": "Questo documento è disponibile solo in inglese. In caso di differenze con una traduzione, prevale il testo inglese."
   }
 }

@@ -895,7 +895,9 @@
         "vistacast": "面向工廠、門市、倉儲等場景的 AI 資料分析。",
         "vistaremote": "提供員工資料分析與遠端部署協助。"
       }
-    }
+    },
+    "legalTerms": "使用者協議",
+    "legalPrivacy": "隱私政策"
   },
   "terminal": {
     "title": "DataLuminary — 5 分鐘本地啟動",
@@ -905,5 +907,11 @@
     "frontendComment": "# 前端介面   → localhost:3003",
     "done": "# ✓  3 條命令，5 分鐘，完成！",
     "defaultAccount": "# 預設帳號: admin / admin!@#123"
+  },
+  "legal": {
+    "back": "返回首頁",
+    "terms": "使用者協議",
+    "privacy": "隱私政策",
+    "langNotice": "本文件目前提供簡體中文版本，如與其他語言版本不一致，以英文版為準。"
   }
 }

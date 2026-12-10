@@ -895,7 +895,9 @@
         "vistacast": "공장·매장·창고 등 현장 맞춤형 AI 데이터 분석.",
         "vistaremote": "직원 데이터 분석과 원격 배포 지원."
       }
-    }
+    },
+    "legalTerms": "이용 약관",
+    "legalPrivacy": "개인정보"
   },
   "terminal": {
     "title": "DataLuminary — 5분 로컬 시작",
@@ -905,5 +907,11 @@
     "frontendComment": "# 프론트엔드 UI   → localhost:3003",
     "done": "# ✓  3개 명령, 5분, 완료!",
     "defaultAccount": "# 기본 계정: admin / admin!@#123"
+  },
+  "legal": {
+    "back": "홈으로 돌아가기",
+    "terms": "이용 약관",
+    "privacy": "개인정보 처리방침",
+    "langNotice": "이 문서는 영어로만 제공됩니다. 번역본과 차이가 있는 경우 영어 원문이 우선합니다."
   }
 }

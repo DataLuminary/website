@@ -14,6 +14,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: locale === 'zh-CN' || locale === 'en' ? 1 : 0.8,
   }))
 
+  const legal = locales.flatMap((locale) =>
+    (['terms', 'privacy'] as const).map((kind) => ({
+      url: `${SITE_URL}${locale === 'en' ? '' : `/${locale}`}/legal/${kind}/`,
+      lastModified,
+      changeFrequency: 'yearly' as const,
+      priority: 0.3,
+    })),
+  )
+
   return [
     {
       url: `${SITE_URL}/`,
@@ -22,5 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     ...localeHomes.filter((e) => e.url !== `${SITE_URL}/`),
+    ...legal,
   ]
 }

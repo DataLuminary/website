@@ -2,6 +2,7 @@
 
 import { GitBranch, ArrowUpRight } from 'lucide-react'
 import { useTranslations } from 'next-intl'
+import { Link } from '@/i18n/navigation'
 import { Logo } from './logo'
 
 type EcoKey = 'blockyedu' | 'syncrobrain' | 'vistacast' | 'vistaremote' | 'doerflow'
@@ -163,6 +164,18 @@ export function SiteFooter() {
         <div className="mt-12 flex flex-col items-center gap-3 border-t border-border pt-6 sm:flex-row sm:justify-between">
           <p className="text-sm text-muted-foreground">{t('copyright')}</p>
           <div className="flex items-center gap-4 text-xs text-muted-foreground">
+            <Link
+              href="/legal/terms/"
+              className="transition-colors hover:text-cyan"
+            >
+              {t('legalTerms')}
+            </Link>
+            <Link
+              href="/legal/privacy/"
+              className="transition-colors hover:text-cyan"
+            >
+              {t('legalPrivacy')}
+            </Link>
             <a
               href={LUMINARYWORKS_SITE}
               target="_blank"

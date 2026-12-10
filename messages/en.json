@@ -901,7 +901,9 @@
         "vistacast": "Scene-specific AI analytics for factories, stores & warehouses.",
         "vistaremote": "Workforce analytics with remote deployment assistance."
       }
-    }
+    },
+    "legalTerms": "Terms",
+    "legalPrivacy": "Privacy"
   },
   "terminal": {
     "title": "DataLuminary — Local start in 5 minutes",
@@ -911,5 +913,11 @@
     "frontendComment": "# Frontend UI   → localhost:3003",
     "done": "# ✓  3 commands, 5 minutes, done!",
     "defaultAccount": "# Default account: admin / admin!@#123"
+  },
+  "legal": {
+    "back": "Back to home",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "langNotice": "This document is available in English only. If it differs from a translation, the English text applies."
   }
 }
